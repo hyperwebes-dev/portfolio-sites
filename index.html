@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyper Web | Tecnologia para o seu Negócio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <style>
+        /* --- CSS: O ESTILO DA HYPER WEB --- */
+        :root {
+            --primary: #00d2ff;
+            --secondary: #9d50bb;
+            --bg: #050505;
+            --card-bg: #111111;
+            --text: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header / Menu */
+        header {
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            background: rgba(5, 5, 5, 0.8);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.4s;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+
+        .logo span { color: var(--primary); }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #bbb;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #111 0%, #050505 100%);
+        }
+
+        .titulo-tech {
+            font-size: clamp(2.5rem, 8vw, 6rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .titulo-tech span {
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .descricao-equipe {
+            max-width: 700px;
+            font-size: 1.1rem;
+            color: #888;
+            margin-bottom: 40px;
+        }
+
+        /* Botões */
+        .btn-glow {
+            padding: 18px 35px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            text-transform: uppercase;
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.4);
+            transition: 0.4s;
+            display: inline-block;
+        }
+
+        .btn-glow:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 35px rgba(0, 210, 255, 0.6);
+        }
+
+        /* Soluções / Cards */
+        .servicos { padding: 100px 0; }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        .grid-solucoes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--primary);
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            margin: 15px 0;
+            color: var(--primary);
+        }
+
+        /* Botão Flutuante WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            z-index: 1000;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .whatsapp-float:hover { transform: scale(1.1); }
+
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid #222;
+            color: #444;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/SEUNUMERO" class="whatsapp-float" target="_blank">
+        <i>WA</i>
+    </a>
+
+    <header id="header">
+        <div class="container nav">
+            <div class="logo">HYPER<span>WEB</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#servicos">Soluções</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="home" class="hero container">
+        <h1 class="titulo-tech">HYPER <span>WEB</span></h1>
+        <p class="descricao-equipe">
+            Somos uma equipe de desenvolvedores focada em negócios locais e online. Empenhados em criar a presença digital que seu negócio precisa para atrair mais clientes e vender mais através de sites velozes e tecnológicos.
+        </p>
+        <a href="https://wa.me/27996544599?text=Quero%20fazer%20uma%20simulação" class="btn-glow">Faça sua simulação!</a>
+    </section>
+
+    <section id="servicos" class="servicos container">
+        <h2 class="section-title">O que entregamos</h2>
+        <div class="grid-solucoes">
+            <div class="card">
+                <h2>🚀</h2>
+                <h3>Landing Pages</h3>
+                <p>Páginas otimizadas para converter visitantes em vendas no mesmo instante. Perfeito para anúncios.</p>
+            </div>
+            <div class="card">
+                <h2>🍔</h2>
+                <h3>Cardápio Digital</h3>
+                <p>Modernize seus pedidos. Interface rápida para lanchonetes e restaurantes venderem direto no WhatsApp.</p>
+            </div>
+            <div class="card">
+                <h2>🏢</h2>
+                <h3>Sites Institucionais</h3>
+                <p>Sua empresa no Google com autoridade. Design limpo e profissional para negócios que buscam crescer.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <p>&copy; 2026 Hyper Web. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // --- JAVASCRIPT: ANIMAÇÕES ---
+        const sr = ScrollReveal({
+            origin: 'bottom',
+            distance: '50px',
+            duration: 1500,
+            reset: false
+        });
+
+        sr.reveal('.titulo-tech', { delay: 100 });
+        sr.reveal('.descricao-equipe', { delay: 300 });
+        sr.reveal('.btn-glow', { delay: 500 });
+        sr.reveal('.card', { interval: 200 });
+
+        // Efeito no Header ao rolar
+        window.onscroll = function() {
+            const header = document.getElementById("header");
+            if (window.pageYOffset > 50) {
+                header.style.padding = "10px 0";
+                header.style.background = "rgba(5, 5, 5, 0.95)";
+            } else {
+                header.style.padding = "20px 0";
+                header.style.background = "rgba(5, 5, 5, 0.8)";
+            }
+        };
+    </script>
+</body>
+</html>
